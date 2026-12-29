@@ -1,0 +1,266 @@
+{
+  "env": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "seed": 42
+  },
+  "n_raw": 395,
+  "n_cols_raw": 33,
+  "n_features": 30,
+  "n_num": 13,
+  "n_cat": 17,
+  "n_pass": 265,
+  "n_fail": 130,
+  "n_train": 316,
+  "n_test": 79,
+  "train_pass": 212,
+  "train_fail": 104,
+  "test_pass": 53,
+  "test_fail": 26,
+  "cv_table": [
+    {
+      "Model": "DummyClassifier (Baseline)",
+      "CV5_Train_F1_Macro": 0.4015,
+      "CV5_Val_F1_Macro": 0.4015,
+      "CV5_Val_F1_Std": 0.0022,
+      "CV5_Accuracy": 0.6709,
+      "CV5_Recall_Fail": 0.0,
+      "CV5_F1_Fail": 0.0,
+      "CV5_ROC_AUC": 0.5,
+      "RCV15_Val_F1_Macro": 0.4015,
+      "RCV15_Val_F1_Std": 0.0022,
+      "Gap_RCV15": 0.0,
+      "Waktu_CV5_Detik": 0.272
+    },
+    {
+      "Model": "LogisticRegression",
+      "CV5_Train_F1_Macro": 0.7285,
+      "CV5_Val_F1_Macro": 0.6067,
+      "CV5_Val_F1_Std": 0.0668,
+      "CV5_Accuracy": 0.6901,
+      "CV5_Recall_Fail": 0.3657,
+      "CV5_F1_Fail": 0.427,
+      "CV5_ROC_AUC": 0.6884,
+      "RCV15_Val_F1_Macro": 0.6181,
+      "RCV15_Val_F1_Std": 0.0526,
+      "Gap_RCV15": 0.1032,
+      "Waktu_CV5_Detik": 0.312
+    },
+    {
+      "Model": "DecisionTree (max_depth=5)",
+      "CV5_Train_F1_Macro": 0.8073,
+      "CV5_Val_F1_Macro": 0.6144,
+      "CV5_Val_F1_Std": 0.0928,
+      "CV5_Accuracy": 0.6933,
+      "CV5_Recall_Fail": 0.3733,
+      "CV5_F1_Fail": 0.4402,
+      "CV5_ROC_AUC": 0.6242,
+      "RCV15_Val_F1_Macro": 0.6176,
+      "RCV15_Val_F1_Std": 0.0604,
+      "Gap_RCV15": 0.1782,
+      "Waktu_CV5_Detik": 0.271
+    },
+    {
+      "Model": "RandomForest (Tuned P12)",
+      "CV5_Train_F1_Macro": 0.8805,
+      "CV5_Val_F1_Macro": 0.6101,
+      "CV5_Val_F1_Std": 0.0361,
+      "CV5_Accuracy": 0.7247,
+      "CV5_Recall_Fail": 0.279,
+      "CV5_F1_Fail": 0.3989,
+      "CV5_ROC_AUC": 0.6928,
+      "RCV15_Val_F1_Macro": 0.6085,
+      "RCV15_Val_F1_Std": 0.034,
+      "Gap_RCV15": 0.2703,
+      "Waktu_CV5_Detik": 1.468
+    },
+    {
+      "Model": "RandomForest (Regularized + Balanced)",
+      "CV5_Train_F1_Macro": 0.9306,
+      "CV5_Val_F1_Macro": 0.6456,
+      "CV5_Val_F1_Std": 0.0389,
+      "CV5_Accuracy": 0.7089,
+      "CV5_Recall_Fail": 0.4329,
+      "CV5_F1_Fail": 0.4963,
+      "CV5_ROC_AUC": 0.6929,
+      "RCV15_Val_F1_Macro": 0.6479,
+      "RCV15_Val_F1_Std": 0.0393,
+      "Gap_RCV15": 0.2815,
+      "Waktu_CV5_Detik": 2.134
+    },
+    {
+      "Model": "GradientBoosting",
+      "CV5_Train_F1_Macro": 0.8932,
+      "CV5_Val_F1_Macro": 0.6036,
+      "CV5_Val_F1_Std": 0.0474,
+      "CV5_Accuracy": 0.7057,
+      "CV5_Recall_Fail": 0.3081,
+      "CV5_F1_Fail": 0.4043,
+      "CV5_ROC_AUC": 0.6736,
+      "RCV15_Val_F1_Macro": 0.627,
+      "RCV15_Val_F1_Std": 0.0617,
+      "Gap_RCV15": 0.2732,
+      "Waktu_CV5_Detik": 0.703
+    },
+    {
+      "Model": "MLPClassifier (32,) ES=True",
+      "CV5_Train_F1_Macro": 0.5269,
+      "CV5_Val_F1_Macro": 0.4748,
+      "CV5_Val_F1_Std": 0.0736,
+      "CV5_Accuracy": 0.6139,
+      "CV5_Recall_Fail": 0.1743,
+      "CV5_F1_Fail": 0.2123,
+      "CV5_ROC_AUC": 0.5713,
+      "RCV15_Val_F1_Macro": 0.4658,
+      "RCV15_Val_F1_Std": 0.0594,
+      "Gap_RCV15": 0.0346,
+      "Waktu_CV5_Detik": 0.524
+    }
+  ],
+  "tuning": {
+    "n_candidates": 18,
+    "total_fits": 90,
+    "seconds": 26.71,
+    "best_params_grid": {
+      "model__class_weight": "balanced_subsample",
+      "model__max_depth": 10,
+      "model__min_samples_leaf": 5
+    },
+    "best_score_grid": 0.6519,
+    "reg_balanced_cv5": 0.6456,
+    "reg_balanced_cv5_std": 0.0389
+  },
+  "test_dummy": {
+    "Model": "DummyClassifier (Baseline)",
+    "Test_F1_Macro": 0.4015,
+    "Test_Accuracy": 0.6709,
+    "Test_Recall_Fail": 0.0,
+    "Test_Precision_Fail": 0.0,
+    "Test_F1_Fail": 0.0,
+    "Test_ROC_AUC": 0.5,
+    "Test_PR_AUC_Fail": 0.3291
+  },
+  "test_final": {
+    "Model": "RandomForest (Regularized + Balanced)",
+    "Test_F1_Macro": 0.6116,
+    "Test_Accuracy": 0.6835,
+    "Test_Recall_Fail": 0.3846,
+    "Test_Precision_Fail": 0.5263,
+    "Test_F1_Fail": 0.4444,
+    "Test_ROC_AUC": 0.6284,
+    "Test_PR_AUC_Fail": 0.5039
+  },
+  "cm_test": [
+    [
+      10,
+      16
+    ],
+    [
+      9,
+      44
+    ]
+  ],
+  "oof_cm_50": {
+    "tn": 45,
+    "fp": 59,
+    "fn": 33,
+    "tp": 179
+  },
+  "threshold_oof": [
+    {
+      "Threshold_Pass": 0.4,
+      "OOF_F1_Macro": 0.5643,
+      "OOF_Recall_Fail": 0.2115,
+      "OOF_Precision_Fail": 0.6471,
+      "FP_Fail_ke_Pass": 82,
+      "FN_Pass_ke_Fail": 12,
+      "Total_Biaya": 832
+    },
+    {
+      "Threshold_Pass": 0.45,
+      "OOF_F1_Macro": 0.5915,
+      "OOF_Recall_Fail": 0.2885,
+      "OOF_Precision_Fail": 0.5769,
+      "FP_Fail_ke_Pass": 74,
+      "FN_Pass_ke_Fail": 22,
+      "Total_Biaya": 762
+    },
+    {
+      "Threshold_Pass": 0.5,
+      "OOF_F1_Macro": 0.645,
+      "OOF_Recall_Fail": 0.4327,
+      "OOF_Precision_Fail": 0.5769,
+      "FP_Fail_ke_Pass": 59,
+      "FN_Pass_ke_Fail": 33,
+      "Total_Biaya": 623
+    },
+    {
+      "Threshold_Pass": 0.55,
+      "OOF_F1_Macro": 0.6426,
+      "OOF_Recall_Fail": 0.5096,
+      "OOF_Precision_Fail": 0.5248,
+      "FP_Fail_ke_Pass": 51,
+      "FN_Pass_ke_Fail": 48,
+      "Total_Biaya": 558
+    },
+    {
+      "Threshold_Pass": 0.6,
+      "OOF_F1_Macro": 0.6034,
+      "OOF_Recall_Fail": 0.6058,
+      "OOF_Precision_Fail": 0.4468,
+      "FP_Fail_ke_Pass": 41,
+      "FN_Pass_ke_Fail": 78,
+      "Total_Biaya": 488
+    },
+    {
+      "Threshold_Pass": 0.65,
+      "OOF_F1_Macro": 0.5591,
+      "OOF_Recall_Fail": 0.7788,
+      "OOF_Precision_Fail": 0.4112,
+      "FP_Fail_ke_Pass": 23,
+      "FN_Pass_ke_Fail": 116,
+      "Total_Biaya": 346
+    },
+    {
+      "Threshold_Pass": 0.7,
+      "OOF_F1_Macro": 0.4706,
+      "OOF_Recall_Fail": 0.9038,
+      "OOF_Precision_Fail": 0.3775,
+      "FP_Fail_ke_Pass": 10,
+      "FN_Pass_ke_Fail": 155,
+      "Total_Biaya": 255
+    }
+  ],
+  "error_analysis": {
+    "seg1_fp": 55,
+    "seg1_n": 61,
+    "seg1_pct": 90.2,
+    "seg2_err": 29,
+    "seg2_n": 66,
+    "seg2_pct": 43.9,
+    "fp_abs_mean": 7.68,
+    "fn_oof": 33,
+    "pass_total": 212,
+    "fn_pct": 15.6,
+    "fp_oof": 59,
+    "fail_total": 104,
+    "fp_pct": 56.7
+  },
+  "gender_audit": {
+    "F": {
+      "n": 161.0,
+      "error_rate": 0.3292,
+      "recall_fail": 0.4138
+    },
+    "M": {
+      "n": 155.0,
+      "error_rate": 0.2516,
+      "recall_fail": 0.4565
+    }
+  }
+}

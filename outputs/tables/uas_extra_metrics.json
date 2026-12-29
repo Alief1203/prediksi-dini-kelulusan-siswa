@@ -1,0 +1,102 @@
+{
+  "oof_roc_pr": {
+    "RF (Reg + Balanced)": {
+      "oof_roc_auc": 0.6828,
+      "oof_pr_auc_fail": 0.5303
+    },
+    "GradientBoosting": {
+      "oof_roc_auc": 0.6707,
+      "oof_pr_auc_fail": 0.542
+    },
+    "LogisticRegression": {
+      "oof_roc_auc": 0.6842,
+      "oof_pr_auc_fail": 0.5294
+    },
+    "MLPClassifier (32,)": {
+      "oof_roc_auc": 0.5606,
+      "oof_pr_auc_fail": 0.3642
+    }
+  },
+  "prevalence_fail_train": 0.3291,
+  "top15_features": [
+    [
+      "failures",
+      0.1388
+    ],
+    [
+      "absences",
+      0.1096
+    ],
+    [
+      "goout",
+      0.0638
+    ],
+    [
+      "age",
+      0.046
+    ],
+    [
+      "health",
+      0.0417
+    ],
+    [
+      "Walc",
+      0.0398
+    ],
+    [
+      "freetime",
+      0.0356
+    ],
+    [
+      "Fedu",
+      0.0356
+    ],
+    [
+      "Medu",
+      0.0341
+    ],
+    [
+      "famrel",
+      0.0316
+    ],
+    [
+      "schoolsup_yes",
+      0.0309
+    ],
+    [
+      "studytime",
+      0.0279
+    ],
+    [
+      "Dalc",
+      0.0254
+    ],
+    [
+      "sex_M",
+      0.0251
+    ],
+    [
+      "paid_yes",
+      0.0195
+    ]
+  ],
+  "n_ohe_features": 39,
+  "audit_stats": {
+    "G1_G3_corr": 0.8015,
+    "G2_G3_corr": 0.9049,
+    "absences_median": 4.0,
+    "absences_max": 75,
+    "absences_iqr_outliers": 15,
+    "failures_gt0": 83,
+    "failures_eq0": 312,
+    "school_GP": 349,
+    "school_MS": 46,
+    "sex_F": 208,
+    "sex_M": 187,
+    "age_min": 15,
+    "age_max": 22,
+    "age_mean": 16.7,
+    "G3_mean": 10.42,
+    "G3_std": 4.58
+  }
+}

@@ -1,0 +1,4 @@
+Skenario,Jumlah_Fitur_Mentah,F1_Macro_CV5,F1_Macro_CV5_Std,F1_Macro_RCV5x3,F1_Macro_RCV5x3_Std,Recall_Fail_CV5,ROC_AUC_CV5,Selisih_F1_Macro_vs_Utama
+Tanpa G1/G2 (Skenario Utama),30,0.6456,0.0389,0.6479,0.0393,0.4329,0.6929,0.0
+Dengan G1 saja (+G1),31,0.8175,0.0225,0.8251,0.0474,0.8371,0.9153,0.1719
+Dengan G1 dan G2 (+G1+G2),32,0.9156,0.0193,0.9152,0.0305,0.9224,0.9726,0.2701

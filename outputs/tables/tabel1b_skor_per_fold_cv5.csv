@@ -1,0 +1,36 @@
+Model,Fold,F1_Macro,Recall_Fail,Accuracy
+DummyClassifier (Baseline),1,0.4019,0.0,0.6719
+DummyClassifier (Baseline),2,0.4,0.0,0.6667
+DummyClassifier (Baseline),3,0.4,0.0,0.6667
+DummyClassifier (Baseline),4,0.4,0.0,0.6667
+DummyClassifier (Baseline),5,0.4057,0.0,0.6825
+LogisticRegression,1,0.4776,0.1429,0.625
+LogisticRegression,2,0.6703,0.5238,0.7143
+LogisticRegression,3,0.6242,0.381,0.6984
+LogisticRegression,4,0.6242,0.381,0.6984
+LogisticRegression,5,0.6375,0.4,0.7143
+DecisionTree (max_depth=5),1,0.5194,0.2381,0.625
+DecisionTree (max_depth=5),2,0.6889,0.4762,0.746
+DecisionTree (max_depth=5),3,0.6637,0.4286,0.7302
+DecisionTree (max_depth=5),4,0.713,0.5238,0.7619
+DecisionTree (max_depth=5),5,0.4868,0.2,0.6032
+RandomForest (Tuned P12),1,0.6082,0.2857,0.7188
+RandomForest (Tuned P12),2,0.6363,0.3333,0.7302
+RandomForest (Tuned P12),3,0.5408,0.1905,0.6825
+RandomForest (Tuned P12),4,0.6327,0.2857,0.746
+RandomForest (Tuned P12),5,0.6327,0.3,0.746
+RandomForest (Regularized + Balanced),1,0.6264,0.381,0.7031
+RandomForest (Regularized + Balanced),2,0.6232,0.4286,0.6825
+RandomForest (Regularized + Balanced),3,0.7033,0.4762,0.7619
+RandomForest (Regularized + Balanced),4,0.5971,0.4286,0.6508
+RandomForest (Regularized + Balanced),5,0.6777,0.45,0.746
+GradientBoosting,1,0.5541,0.1905,0.7031
+GradientBoosting,2,0.5855,0.381,0.6508
+GradientBoosting,3,0.5625,0.2381,0.6825
+GradientBoosting,4,0.6375,0.381,0.7143
+GradientBoosting,5,0.6786,0.35,0.7778
+"MLPClassifier (32,) ES=True",1,0.4208,0.0476,0.625
+"MLPClassifier (32,) ES=True",2,0.4642,0.3333,0.5079
+"MLPClassifier (32,) ES=True",3,0.4338,0.0476,0.6508
+"MLPClassifier (32,) ES=True",4,0.4361,0.1429,0.5556
+"MLPClassifier (32,) ES=True",5,0.6193,0.3,0.7302

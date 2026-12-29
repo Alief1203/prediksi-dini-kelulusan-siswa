@@ -1,0 +1,6 @@
+rank_test_score,params,mean_test_score,std_test_score,mean_train_score,mean_fit_time
+1,"{'model__class_weight': 'balanced_subsample', 'model__max_depth': 10, 'model__min_samples_leaf': 5}",0.6519342251510125,0.03148639059715657,0.90221966017698,0.2895533561706543
+2,"{'model__class_weight': 'balanced_subsample', 'model__max_depth': 6, 'model__min_samples_leaf': 3}",0.6499363009290671,0.041956742219102644,0.8915380779650428,0.29231767654418944
+3,"{'model__class_weight': 'balanced_subsample', 'model__max_depth': 6, 'model__min_samples_leaf': 1}",0.6484064519537581,0.03333669748575961,0.909295990636766,0.309783935546875
+4,"{'model__class_weight': 'balanced_subsample', 'model__max_depth': 8, 'model__min_samples_leaf': 1}",0.6480801295734244,0.030345718742928768,0.9511073676405191,0.3049257755279541
+5,"{'model__class_weight': 'balanced_subsample', 'model__max_depth': 8, 'model__min_samples_leaf': 3}",0.6455531439460284,0.038948036682565336,0.9305837373191306,0.3001252174377441
